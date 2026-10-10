@@ -1552,3 +1552,9 @@ Ao abrir uma Issue ou Pull Request, informe as versões exatas e diferencie clar
 - e qualquer comando específico daquele modelo.
 
 Isso ajuda a transformar o repositório em uma referência multi-dispositivo sem induzir outros usuários a executar flashes incompatíveis.
+
+---
+
+# 46. Uso de Inteligência Artificial
+
+Em conformidade com a Política de Uso Responsável da IA da FT/UnB, declara-se que este material foi elaborado com apoio de ferramentas de inteligência artificial generativa (Claude, ChatGPT e Gemini), sob revisão e responsabilidade do professor.
